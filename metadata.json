@@ -1,0 +1,8 @@
+{
+  "name": "Modern Personal Portfolio",
+  "description": "A high-end, responsive portfolio website for professionals, featuring smooth animations, academic history, project showcases, and a clean dark/light UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
